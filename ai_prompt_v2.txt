@@ -1,0 +1,10 @@
+Task: Write a one-page decision report for a regional operations director from the verified numbers below. Writing only. Do not recompute or change any number.
+Context: Blinkit promises delivery within 10 minutes. The target is 80% of delivered orders on time in every cluster and hour band. The director decides which clusters and hours get more riders and where to hold back new-customer promotions. Data: 4 weeks, 2026-10-05 to 2026-11-01, simulated, delivered orders only, about 200 delivered orders per day.
+Verified numbers: Overall on time 79.01. First 7 days 80.97. Last 7 days 76.14. Bands: Evening 69.17, Lunch 75.09, Afternoon 88.74, Morning 89.92. Cells below 80: 8 of 24. Worst cells: Whitefield - Lunch 42.63, Andheri - Evening 48.49, Koramangala - Evening 59.54. Category: Fruits & Vegetables 62.4, others 81.63 to 84.74.
+Constraints: Maximum 350 words. Plain words, no hype. Name the benchmark for every comparison. Where the data cannot show a cause, write cause unknown. Do not invent causes. Mention that single-day figures are noisy. Give at least three recommendations, each starting with a verb and tied to one cell, cluster or category.
+Format: Markdown with these headings: Headline, Audience and timeline, Data source and period, Decision required, What we found (max 5 bullets), Evidence, Recommendation, Next steps (owner role and due date), Limitations.
+Constraints added after the first draft:
+- Recommend actions only for cells and categories named in the verified numbers. Do not refer to groups of cells you cannot name.
+- The 80% target applies to clusters and hour bands only. Do not state a target for categories.
+- The Evidence section lists file paths only: 02_aggregation_joins.sql, 03_segments.sql, 04_trend.sql, cluster_band_cells.csv, daily_compliance.csv, category_compliance.csv, kpi_summary.csv, blinkit_sla_stats.xlsx. Do not put findings there.
+- Use only these owner roles: regional operations director, rider-fleet lead, data team. Write due dates as to be agreed. Do not mention cancelled orders.

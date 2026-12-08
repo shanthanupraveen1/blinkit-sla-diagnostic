@@ -1,0 +1,5 @@
+Constraints added after the first draft:
+- Recommend actions only for cells and categories named in the verified numbers. Do not refer to groups of cells you cannot name.
+- The 80% target applies to clusters and hour bands only. Do not state a target for categories.
+- The Evidence section lists file paths only: 02_aggregation_joins.sql, 03_segments.sql, 04_trend.sql, cluster_band_cells.csv, daily_compliance.csv, category_compliance.csv, kpi_summary.csv, blinkit_sla_stats.xlsx. Do not put findings there.
+- Use only these owner roles: regional operations director, rider-fleet lead, data team. Write due dates as to be agreed. Do not mention cancelled orders.
